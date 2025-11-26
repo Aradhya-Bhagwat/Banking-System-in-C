@@ -24,7 +24,7 @@ It demonstrates the use of **Object-Oriented Programming (OOP)** concepts such a
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/aradhya0507/Banking-System-in-Cpp.git
+   git clone https://github.com/Aradhya-Bhagwat/Banking-System-in-C-.git
 
 
 2.	Navigate to the project directory:
